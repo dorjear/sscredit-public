@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seashell Credit - Your Trusted Mortgage Broker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .highlight-gradient {
+            background: linear-gradient(45deg, rgba(0, 123, 255, 0.1), rgba(255, 255, 255, 0.1));
+        }
+        .fade-in-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .fade-in-element.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="font-sans">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="imgs/img4.png" alt="Seashell Credit Logo" class="h-12 mr-4">
+                <h1 class="text-2xl font-bold text-gray-800">Seashell Credit</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#" class="text-gray-600 hover:text-blue-500">Why Choose Us</a>
+                <a href="#services" class="text-gray-600 hover:text-blue-500">Our Services</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-500">About Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-500">Contact Us</a>
+            </div>
+            <div class="md:hidden">
+                <button class="text-gray-800 focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section class="text-center my-16">
+            <h2 class="text-5xl font-extrabold text-gray-800 leading-tight">Consulting & Services</h2>
+            <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Welcome to Seashell Credit, Australia's premier mortgage broker specializing in home loan mortgages. We are your trusted partner in making your homeownership and investment dreams a reality.</p>
+            <a href="#contact" class="mt-8 inline-block bg-blue-500 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-600 transition duration-300">Get free evaluation</a>
+        </section>
+
+        <!-- Services Section (Bento Grid) -->
+        <section id="services" class="my-20">
+            <h3 class="text-4xl font-bold text-center mb-12">Our Services</h3>
+            <div class="bento-grid">
+                <div class="card highlight-gradient md:col-span-2">
+                    <h4 class="text-2xl font-bold mb-4">Home Loan Mortgage Solutions</h4>
+                    <p class="text-gray-600">Our dedicated team will assess your financial situation and goals to match you with the most suitable home loan product from our extensive network of partner banks.</p>
+                </div>
+                <div class="card">
+                    <h4 class="text-2xl font-bold mb-4">Investment Property Financing</h4>
+                    <p class="text-gray-600">We provide expert advice on investment property financing, helping you maximize returns and build a successful investment portfolio.</p>
+                </div>
+                <div class="card">
+                    <h4 class="text-2xl font-bold mb-4">Refinancing Solutions</h4>
+                    <p class="text-gray-600">Looking to refinance? We can assess your situation and find the most cost-effective refinancing options available.</p>
+                </div>
+                <div class="card highlight-gradient md:col-span-2">
+                    <h4 class="text-2xl font-bold mb-4">Non-bank Solutions</h4>
+                    <p class="text-gray-600">As a licensed ACL provider, we offer fast, flexible, and reliable financial services tailored to your needs, ensuring a seamless borrowing experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="my-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <img src="imgs/img5.jpg" alt="About Seashell Credit" class="rounded-lg shadow-lg">
+            </div>
+            <div class="md:w-1/2 md:pl-12">
+                <h3 class="text-4xl font-bold mb-4">Objective</h3>
+                <p class="text-2xl italic text-gray-700 mb-6">“Our Goal is to provide every customer with the most suitable and satisfactory service and support.”</p>
+                <p class="text-lg font-semibold text-gray-800">CEO of Seashell Credit</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="my-20 bg-white p-12 rounded-lg shadow-lg">
+            <h3 class="text-4xl font-bold text-center mb-8">Ready to find out more?</h3>
+            <p class="text-center text-gray-600 mb-12">If you have any enquires regarding home loan, mortgages or financial advices, we welcome you to leave your contact information or leave us a message below.</p>
+            <form class="max-w-xl mx-auto">
+                <div class="flex flex-wrap -mx-3 mb-6">
+                    <div class="w-full md:w-1/2 px-3 mb-6 md:mb-0">
+                        <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-first-name">First Name</label>
+                        <input class="appearance-none block w-full bg-gray-200 text-gray-700 border rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white" id="grid-first-name" type="text">
+                    </div>
+                    <div class="w-full md:w-1/2 px-3">
+                        <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-last-name">Last Name</label>
+                        <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-last-name" type="text">
+                    </div>
+                </div>
+                <div class="flex flex-wrap -mx-3 mb-6">
+                    <div class="w-full px-3">
+                        <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-password">Email</label>
+                        <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-email" type="email">
+                    </div>
+                </div>
+                <div class="flex flex-wrap -mx-3 mb-6">
+                    <div class="w-full px-3">
+                        <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-password">Message</label>
+                        <textarea class=" no-resize appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500 h-48 resize-none" id="message"></textarea>
+                    </div>
+                </div>
+                <div class="md:flex md:items-center">
+                    <button class="shadow bg-blue-500 hover:bg-blue-400 focus:shadow-outline focus:outline-none text-white font-bold py-2 px-4 rounded" type="button">
+                        Submit
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Seashell Credit. All rights reserved.</p>
+            <p class="mt-2">Address: Suite 107 10 Help Street Chatswood NSW 2067 | Email: info@sscredit.com.au</p>
+            <div class="mt-4">
+                <a href="https://asic.gov.au/" target="_blank" class="text-gray-400 hover:text-white mx-2">ASIC</a>
+                <a href="https://www.afca.org.au/" target="_blank" class="text-gray-400 hover:text-white mx-2">AFCA</a>
+            </div>
+            <p class="mt-4 text-sm text-gray-500">Created by @TonyKing</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile menu toggle
+            const btn = document.querySelector("button.text-gray-800");
+            const nav = document.querySelector("div.hidden.md\\:flex");
+            const mobileMenuIcon = btn.querySelector('i');
+
+            btn.addEventListener("click", () => {
+                const isHidden = nav.classList.contains('hidden');
+                if (isHidden) {
+                    nav.classList.remove('hidden');
+                    nav.classList.add('flex', 'flex-col', 'absolute', 'top-full', 'left-0', 'right-0', 'bg-white', 'shadow-lg', 'p-4', 'space-y-2');
+                    mobileMenuIcon.classList.remove('fa-bars');
+                    mobileMenuIcon.classList.add('fa-times');
+                } else {
+                    nav.classList.add('hidden');
+                    nav.classList.remove('flex', 'flex-col', 'absolute', 'top-full', 'left-0', 'right-0', 'bg-white', 'shadow-lg', 'p-4', 'space-y-2');
+                    mobileMenuIcon.classList.remove('fa-times');
+                    mobileMenuIcon.classList.add('fa-bars');
+                }
+            });
+
+            // Scroll animations with Intersection Observer
+            const animatedElements = document.querySelectorAll('.card, .md\\:w-1\\/2, .text-5xl, .text-lg, .inline-block');
+
+            animatedElements.forEach(element => {
+                element.classList.add('fade-in-element');
+
+                const observer = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('is-visible');
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    {
+                        threshold: 0.1
+                    }
+                );
+                observer.observe(element);
+            });
+        });
+    </script>
+
+</body>
+</html>
