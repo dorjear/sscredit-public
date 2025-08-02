@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Loan - Seashell Credit</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            padding: 1rem;
+        }
+        .bento-item {
+            background-color: #1a1a1a;
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .bento-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(100, 255, 218, 0.1) 0%, rgba(0, 0, 0, 0) 70%);
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            z-index: 0;
+        }
+        .bento-item:hover::before {
+            opacity: 1;
+        }
+        .bento-item > * {
+            position: relative;
+            z-index: 1;
+        }
+        .bento-item h3 {
+            color: #64ffda;
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        .bento-item p {
+            color: #b0b0b0;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+        .bento-item.large {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        .bento-item.medium {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+        .bento-item.wide {
+            grid-column: span 2;
+        }
+        .bento-item.tall {
+            grid-row: span 2;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #64ffda, #1e90ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .scroll-animate.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media (min-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100">
+    <!-- Header -->
+    <header class="bg-gray-800 bg-opacity-70 backdrop-filter backdrop-blur-lg shadow-lg fixed w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold gradient-text">Seashell Credit</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="why-choose-us.html" class="text-gray-300 hover:text-white transition duration-300">Why Choose Us</a>
+                <a href="#services" class="text-gray-300 hover:text-white transition duration-300">Our Services</a>
+                <a href="constructionloan.html" class="text-gray-300 hover:text-white transition duration-300">Construction Loan</a>
+                <a href="#about" class="text-gray-300 hover:text-white transition duration-300">About Us</a>
+                <a href="#team" class="text-gray-300 hover:text-white transition duration-300">Team</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition duration-300">Contact Us</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-300 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 bg-opacity-90">
+            <a href="why-choose-us.html" class="block px-6 py-3 text-gray-300 hover:text-white transition duration-300">Why Choose Us</a>
+            <a href="#services" class="block px-6 py-3 text-gray-300 hover:text-white transition duration-300">Our Services</a>
+            <a href="constructionloan.html" class="block px-6 py-3 text-gray-300 hover:text-white transition duration-300">Construction Loan</a>
+            <a href="#about" class="block px-6 py-3 text-gray-300 hover:text-white transition duration-300">About Us</a>
+            <a href="#team" class="block px-6 py-3 text-gray-300 hover:text-white transition duration-300">Team</a>
+            <a href="#contact" class="block px-6 py-3 text-gray-300 hover:text-white transition duration-300">Contact Us</a>
+        </div>
+    </header>
+
+    <main class="pt-24">
+        <section class="container mx-auto px-6 py-12 text-center scroll-animate">
+            <h1 class="text-5xl font-extrabold gradient-text mb-4">建筑贷款</h1>
+            <p class="text-xl text-gray-400">助您实现梦想家园的建造</p>
+        </section>
+
+        <section class="bento-grid container mx-auto">
+            <!-- When to apply for a construction loan -->
+            <div class="bento-item large scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-house-building mr-3"></i>何时申请建筑贷款？</h3>
+                <p>无论您是翻新旧房、建造梦想中的豪宅，还是进行房产投资，我们都能提供灵活的建筑贷款方案，以应对大型项目的现金流挑战。</p>
+            </div>
+
+            <!-- How do you get a construction loan? -->
+            <div class="bento-item medium scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-file-contract mr-3"></i>如何获得建筑贷款？</h3>
+                <p>选择注册建筑商后，您需要提供一系列文件，包括市政规划和许可证、保险证明以及包含分阶段付款计划的固定价格合同。</p>
+            </div>
+
+            <!-- Valuation requirements -->
+            <div class="bento-item medium scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-chart-line mr-3"></i>估价要求</h3>
+                <p>在项目开始前，我们需要一份“完工估价”，以确保贷款金额的合理性，并确保您有足够的资金完成项目。</p>
+            </div>
+
+            <!-- Insurance -->
+            <div class="bento-item wide scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-shield-alt mr-3"></i>保险</h3>
+                <p>在任何提款之前，您需要购买建筑商一切险、家庭/房屋保修险和公共责任险，以保障施工期间的风险。</p>
+            </div>
+
+            <!-- Cost overruns -->
+            <div class="bento-item medium scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-exclamation-triangle mr-3"></i>成本超支</h3>
+                <p>如果建筑费用超出预算，请尽快与我们联系。如果无法提供额外资金，您需要自行承担超出的费用。</p>
+            </div>
+
+            <!-- Progressive drawdown -->
+            <div class="bento-item medium scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-hand-holding-usd mr-3"></i>什么是分阶段提款？</h3>
+                <p>建筑贷款允许您分阶段提取贷款，只对已使用的金额支付利息，从而减轻您的负担。</p>
+            </div>
+
+            <!-- The five stages of construction -->
+            <div class="bento-item tall scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-list-ol mr-3"></i>典型施工的五个阶段</h3>
+                <ul class="list-disc list-inside text-gray-400 mt-2">
+                    <li>铺设地基</li>
+                    <li>屋顶和瓷砖</li>
+                    <li>内部装修</li>
+                    <li>封顶</li>
+                    <li>最终付款</li>
+                </ul>
+            </div>
+
+            <!-- Final Payment -->
+            <div class="bento-item medium scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-money-check-alt mr-3"></i>最终付款</h3>
+                <p>在最终付款前，您需要提供入住证明或最终检查证书，以及可能需要的建筑保险/火灾保险单。</p>
+            </div>
+
+            <!-- Paying interest-only on your loan -->
+            <div class="bento-item medium scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-percent mr-3"></i>贷款只付利息</h3>
+                <p>我们的建筑贷款设计旨在确保您不会提取超出所需的资金，并且在施工期间只支付利息。</p>
+            </div>
+
+            <!-- Your construction team -->
+            <div class="bento-item wide scroll-animate">
+                <h3 class="flex items-center"><i class="fas fa-users mr-3"></i>您的施工团队</h3>
+                <p>您需要一个紧密协作的团队，包括建筑商、建筑师、项目经理、水管工、电工和分包商，这需要良好的规划、灵活性和沟通。</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 bg-opacity-70 backdrop-filter backdrop-blur-lg text-gray-400 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2035 by ITG. Powered and secured by Wix. All rights reserved.</p>
+            <p class="mt-2">Created by @TonyKing</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Scroll animation
+        const scrollElements = document.querySelectorAll('.scroll-animate');
+
+        const elementInView = (el, dividend = 1) => {
+            const elementTop = el.getBoundingClientRect().top;
+            return (
+                elementTop <=
+                (window.innerHeight || document.documentElement.clientHeight) / dividend
+            );
+        };
+
+        const displayScrollElement = (element) => {
+            element.classList.add('is-visible');
+        };
+
+        const hideScrollElement = (element) => {
+            element.classList.remove('is-visible');
+        };
+
+        const handleScrollAnimation = () => {
+            scrollElements.forEach((el) => {
+                if (elementInView(el, 1.25)) {
+                    displayScrollElement(el);
+                } else {
+                    // Optional: hide element when out of view
+                    // hideScrollElement(el);
+                }
+            });
+        };
+
+        window.addEventListener('scroll', handleScrollAnimation);
+        // Initial check on load
+        handleScrollAnimation();
+    </script>
+</body>
+</html>
